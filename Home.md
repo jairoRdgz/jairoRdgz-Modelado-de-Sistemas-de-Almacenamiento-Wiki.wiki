@@ -3,19 +3,19 @@
 El curso de modelado de sistemas de información es…
 
 Indice
-1. [[Elementos del modelado|ModelElement]]
+1. [Elementos del modelado](#My-Great-Heading)
 
-   1.1. [[Entidades|Entidades]].
+   1.1. [Entidades](#Entidades).
 
-   1.2. [[Atributos|Atributos]].
+   1.2. [Atributos](#Atributos).
 
-   1.3. [[Relaciones|Relaciones]].
+   1.3. [Relaciones](#Relaciones).
 
-   1.4. [[Roles|Roles]].
+   1.4. [Roles](#Roles).
 
-   1.5. Participación de una entidad en la relación.
+   1.5. [Participación de una entidad en la relación](#Participación-de-una-entidad-en-la-relación).
 
-   1.6. Cardinalidad de una entidad en la relación.
+   1.6. [Cardinalidad de una entidad en la relación](#Cardinalidad-de-una-entidad-en-la-relación).
 
 2. Modelo conceptual.
 
@@ -55,4 +55,4 @@ Indice
 
 5. Recomendaciones y buenas prácticas
 
-### SIsas Mi perro {#ModelElement}
+### My Great Heading
