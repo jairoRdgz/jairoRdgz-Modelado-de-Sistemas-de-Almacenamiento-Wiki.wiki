@@ -21,7 +21,7 @@ Indice
 
    2.1. [¿Que es?](#¿Que-es?).
 
-   2.2. [¿Como se hace?](#¿Como se hace?).
+   2.2. [¿Como se hace?](#¿Como-se-hace?).
 
    2.3. [Ejemplo](#Ejemplo).
 
