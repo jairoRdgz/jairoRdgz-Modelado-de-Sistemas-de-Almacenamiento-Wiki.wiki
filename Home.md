@@ -27,23 +27,23 @@ Indice
 
    2.4. [Notación MER de Chen](#Notación-MER-de-Chen).
 
-       2.4.1. [¿Que es?](#¿Que-es?).
+      2.4.1. [¿Que es?](#¿Que-es?).
 
-       2.4.2. [Elementos sintácticos](#Elementos-sintácticos).
+      2.4.2. [Elementos sintácticos](#Elementos-sintácticos).
 
    2.5. [Notación Pata de gallina](#Notación-Pata-de-gallina).
 
-        2.5.1. [¿Que es?](#¿Que-es?).
+       2.5.1. [¿Que es?](#¿Que-es?).
 
-        2.5.2. [Elementos sintácticos](#Elementos-sintácticos).
+       2.5.2. [Elementos sintácticos](#Elementos-sintácticos).
 
    2.6. [MER de Chen Vs. Pata de gallina](#MER-de-Chen-Vs.-Pata-de-gallina).
 
-        2.6.1. [Diferencias](#Diferencias).
+       2.6.1. [Diferencias](#Diferencias).
 
-        2.6.2. [Similitudes](#Similitudes).
+       2.6.2. [Similitudes](#Similitudes).
 
-        2.6.3. [Ejemplo](#Ejemplo).
+       2.6.3. [Ejemplo](#Ejemplo).
 
 3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
 
