@@ -3,7 +3,7 @@
 El curso de modelado de sistemas de información es…
 
 Indice
-1. [Elementos del modelado](#My-Great-Heading)
+1. [Elementos del modelado](#Elementos-del-modelado)
 
    1.1. [Entidades](#Entidades).
 
@@ -55,4 +55,8 @@ Indice
 
 5. Recomendaciones y buenas prácticas
 
-### My Great Heading
+
+***
+
+
+### Elementos del modelado
