@@ -47,3 +47,10 @@ Son las propiedades o características que tiene una relación, aunque pueden ex
 ### Relaciones
 Es la conexión entre dos conjuntos de entidades la cual nos indica una asociación entre las mismas, también puede describir una dependencia.
 
+Existen relaciones llamadas **roles**, las cuales se presentan cuando una entidad presenta relación con ella misma de una forma recursiva.
+
+También las relaciones pueden ser de dos tipos. Cuando una relación puede no existir siempre es **opcional** y cuando la relación siempre existe es **mandatoria**.
+
+Y por último las relaciones tienen la característica de tener una cardinalidad, lo que nos indica su asociación con las entidades que relaciona, estas pueden tener diferentes valores, **uno** y/o **muchos**. Como las relaciones están asociadas a dos conjuntos de entidades se pueden dar las combinaciones en las que una relación sea de: **uno a uno** -- **muchos a muchos** -- **uno a muchos** -- **muchos a uno**.
+
+
