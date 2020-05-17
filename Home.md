@@ -1,4 +1,4 @@
-# Modelado de Sistemas de información
+![Proceso Modelado](http://materials.cv.uoc.edu/daisy/Materials/PID_00213707/html5/img/05585_m1_01.gif)# Modelado de Sistemas de información
 
 El curso de modelado de sistemas de información es un curso que cubre el proceso de diseño de una base de datos.
 
