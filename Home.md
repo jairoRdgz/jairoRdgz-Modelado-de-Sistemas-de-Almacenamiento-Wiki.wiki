@@ -36,4 +36,14 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 ***
 
 
-### Elementos del modelado
+## Elementos del modelado
+
+### Entidades
+Es la representación de un objeto o concepto del mundo real en la base de datos, siendo cada representación única aun si existen varias entidades del mismo tipo. Las entidades serán los elementos acerca de los cuales queremos guardar información en nuestra base de datos.
+
+### Atributos
+Son las propiedades o características que tiene una relación, aunque pueden existir muchas características solo se modelan como atributos las más relevantes, entre las cuales debe existir un atributo que distingue una entidad de otras de su mismo tipo, a este atributo se le llama identificador.
+
+### Relaciones
+Es la conexión entre dos conjuntos de entidades la cual nos indica una asociación entre las mismas, también puede describir una dependencia.
+
