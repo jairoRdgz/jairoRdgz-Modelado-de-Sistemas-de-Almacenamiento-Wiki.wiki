@@ -63,3 +63,5 @@ En pocas palabras el modelo conceptual es una representación gráfica del probl
 El modelo entidad-relación es una forma simple de representar las entidades de una base de datos definida por Peter Chen en 1976.
 
 Consta de las entidades (representadas en figura de rectángulos y doble rectángulo si es débil), las relaciones entre ellas (representadas por rombos) y los atributos de dichas entidades (representados como rectángulos ovalados); un aspecto importante es que las claves primarias se representan como un atributo subrayado.
+
+![Partes modelo ER](https://image.slidesharecdn.com/basesdedatos-091202214334-phpapp01/95/bases-de-datos-conceptos-basicos-11-728.jpg?cb=1265705944)
