@@ -20,11 +20,11 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 
 2. [Modelo conceptual](#Modelo-conceptual).
 
-   2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
+   2.1. [Notación ER de Chen](#Notación-ER-de-Chen).
 
    2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
 
-   2.3. [MER de Chen Vs. Pata de gallina](#MER-de-Chen-Vs.-Pata-de-gallina).
+   2.3. [ER de Chen Vs. Pata de gallina](#ER-de-Chen-Vs.-Pata-de-gallina).
 
 3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
 
@@ -54,3 +54,12 @@ También las relaciones pueden ser de dos tipos. Cuando una relación puede no e
 Y por último las relaciones tienen la característica de tener una cardinalidad, lo que nos indica su asociación con las entidades que relaciona, estas pueden tener diferentes valores, **uno** y/o **muchos**. Como las relaciones están asociadas a dos conjuntos de entidades se pueden dar las combinaciones en las que una relación sea de: **uno a uno** -- **muchos a muchos** -- **uno a muchos**.
 
 
+## Modelo conceptual
+
+En pocas palabras el modelo conceptual es una representación gráfica del problema en donde se muestran las partes de la base de datos. Es importante para identificar de mejor manera cómo se relacionan los distintos aspectos que conforman el mundo que modelamos.
+
+### Notación ER de Chen
+
+El modelo entidad-relación es una forma simple de representar las entidades de una base de datos definida por Peter Chen en 1976.
+
+Consta de las entidades (representadas en figura de rectángulos y doble rectángulo si es débil), las relaciones entre ellas (representadas por rombos) y los atributos de dichas entidades (representados como rectángulos ovalados); un aspecto importante es que las claves primarias se representan como un atributo subrayado.
