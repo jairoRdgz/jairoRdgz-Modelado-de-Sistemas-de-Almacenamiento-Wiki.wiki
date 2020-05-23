@@ -64,4 +64,4 @@ El modelo entidad-relación es una forma simple de representar las entidades de 
 
 Consta de las entidades (representadas en figura de rectángulos y doble rectángulo si es débil), las relaciones entre ellas (representadas por rombos) y los atributos de dichas entidades (representados como rectángulos ovalados); un aspecto importante es que las claves primarias se representan como un atributo subrayado.
 
-![Partes modelo ER](https://image.slidesharecdn.com/basesdedatos-091202214334-phpapp01/95/bases-de-datos-conceptos-basicos-11-728.jpg?cb=1265705944)
+![Partes modelo ER](https://userscontent2.emaze.com/images/860afd83-481c-4605-9da2-ae23ab5d10f8/ce9095cf7603971b6631bc2054311f89.png)
