@@ -54,6 +54,7 @@ También las relaciones pueden ser de dos tipos. Cuando una relación puede no e
 Y por último las relaciones tienen la característica de tener una cardinalidad, lo que nos indica su asociación con las entidades que relaciona, estas pueden tener diferentes valores, **uno** y/o **muchos**. Como las relaciones están asociadas a dos conjuntos de entidades se pueden dar las combinaciones en las que una relación sea de: **uno a uno** -- **muchos a muchos** -- **uno a muchos**.
 
 
+
 ## Modelo conceptual
 
 En pocas palabras el modelo conceptual es una representación gráfica del problema en donde se muestran las partes de la base de datos. Es importante para identificar de mejor manera cómo se relacionan los distintos aspectos que conforman el mundo que modelamos.
@@ -62,6 +63,6 @@ En pocas palabras el modelo conceptual es una representación gráfica del probl
 
 El modelo entidad-relación es una forma simple de representar las entidades de una base de datos definida por Peter Chen en 1976.
 
-Consta de las entidades (representadas en figura de rectángulos y doble rectángulo si es débil), las relaciones entre ellas (representadas por rombos) y los atributos de dichas entidades (representados como rectángulos ovalados); un aspecto importante es que las claves primarias se representan como un atributo subrayado.
+Consta de las entidades (representadas en figura de rectángulos y doble rectángulo si es débil), las relaciones entre ellas (representadas por rombos) las cuales en las líneas que las unen con sus respectivas entidades tienen la cardinalidad siendo “muchos” representado con una “N” y los atributos de dichas entidades (representados como rectángulos ovalados); un aspecto importante es que las claves primarias se representan como un atributo subrayado.
 
 ![Partes modelo ER](https://userscontent2.emaze.com/images/860afd83-481c-4605-9da2-ae23ab5d10f8/ce9095cf7603971b6631bc2054311f89.png)
