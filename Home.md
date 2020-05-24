@@ -11,8 +11,9 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 
 >***
 >
->## Indice
->1. [Elementos del modelado](#Elementos-del-modelado)
+>| ## Indice |
+>|-----------|
+>|1. [Elementos del modelado](#Elementos-del-modelado)
 >
 >>  1.1. [Entidades](#Entidades).
 >>
@@ -32,8 +33,7 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 >
 >4. [SQL](#SQL).
 >
->5. [Recomendaciones y buenas prácticas](#Recomendaciones-y-buenas-prácticas).
->
+>5. [Recomendaciones y buenas prácticas](#Recomendaciones-y-buenas-prácticas).|
 >***
 
 
