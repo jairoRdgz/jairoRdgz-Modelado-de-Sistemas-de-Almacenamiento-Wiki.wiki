@@ -75,5 +75,5 @@ Consta de las entidades (representadas en figura de rectángulos y doble rectán
 
 Para nuestro caso de empresa el modelo ER de Chen se vería como el siguiente ejemplo:
 
-
+![ejemplo mer](https://drive.google.com/open?id=1WVrLugS4TQrG3EuDKwXWVTpdQehLQlwo)
 
