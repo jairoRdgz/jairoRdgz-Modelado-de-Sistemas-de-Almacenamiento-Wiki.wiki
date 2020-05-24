@@ -94,3 +94,11 @@ Podemos notar otras diferencias como la representación de los atributos de una 
 En ambas notaciones podemos ver que predominan las entidades como el esqueleto principal del modelo y en base a ellas se acomodan las demás partes, esto debido a que las entidades son los objetos más importantes de nuestro problema pues es de quienes necesitamos gestionar datos.
 
 De una forma general, la principal y más importante similitud entre estas dos notaciones es que ambas tienen el mismo objetivo, el modelado de una base de datos de forma detallada, su representación gráfica que nos ayude a un mejor entendimiento del problema, por lo que no hay una notación mejor o peor, simplemente tenemos mas formas de hacerlo y utilizamos la que mejor se ajuste a nuestro problema.
+
+
+
+## Modelo relacional y bases de datos
+
+El modelo relacional para las bases de datos es un modelo basado en la lógica de predicados y las teorías de conjuntos, postulado para su uso por primera vez en 1970 por su creador Edgar Frank Codd se convirtió en un paso primordial a la hora de modelar el mundo de un problema.
+
+En el modelo relacional se toman los datos como conjuntos que se organizan en una tabla por tuplas, en donde cada fila seria un registro de la entidad o relación que representa la tabla y es vista como una N-tupla (N dependiendo del número de datos) donde se ven los diferentes datos que conforman a la entidad o relación, y las columnas serían los campos los datos que conforman las tuplas, teniendo cada columna un único tipo de datos. De esta forma se pueden organizar los registros de una forma que facilita visualizar cada conjunto de datos.
