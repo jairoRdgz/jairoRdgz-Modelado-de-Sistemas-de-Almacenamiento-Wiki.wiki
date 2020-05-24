@@ -10,19 +10,29 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 
 
 ***
-| Indice |
-|-----------|
-|1. [Elementos del modelado](#Elementos-del-modelado)|
-  1.1. [Entidades](#Entidades).
-  1.2. [Atributos](#Atributos).
-  1.3. [Relaciones](#Relaciones).
-|2. [Modelo conceptual](#Modelo-conceptual).|
-  2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
-  2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
-  2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs-Pata-de-Gallina).
-|3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
-|4. [SQL](#SQL).|
-|5. [Recomendaciones y buenas prácticas](#Recomendaciones-y-buenas-prácticas).|
+>## Indice 
+>
+>1. [Elementos del modelado](#Elementos-del-modelado)
+>
+>>  1.1. [Entidades](#Entidades).
+>>
+>>  1.2. [Atributos](#Atributos).
+>>
+>>  1.3. [Relaciones](#Relaciones).
+>
+>2. [Modelo conceptual](#Modelo-conceptual).
+>
+>>  2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
+>>
+>>  2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
+>>
+>>  2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs-Pata-de-Gallina).
+>
+>3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
+>
+>4. [SQL](#SQL).
+>
+>5. [Recomendaciones y buenas prácticas](#Recomendaciones-y-buenas-prácticas).
 ***
 
 
