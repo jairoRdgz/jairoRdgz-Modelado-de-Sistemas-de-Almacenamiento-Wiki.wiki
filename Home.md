@@ -64,6 +64,8 @@ Consta de las entidades representadas en figura de rectángulos y en el caso de 
 
 ![Partes modelo ER](https://userscontent2.emaze.com/images/860afd83-481c-4605-9da2-ae23ab5d10f8/ce9095cf7603971b6631bc2054311f89.png)
 
+![ejemplo mer](https://www.imagenes-temporales.com/subidas/ver/ADKJKO/)
+
 ### Notación Pata de Gallina
 
 También una de las notaciones más usadas es la conocida como “Pata de gallina” descripción que cobrará sentido más adelante.
