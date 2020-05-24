@@ -9,6 +9,8 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 ![Proceso Modelado](http://materials.cv.uoc.edu/daisy/Materials/PID_00213707/html5/img/05585_m1_01.gif)
 
 
+***
+
 >## Indice
 >1. [Elementos del modelado](#Elementos-del-modelado)
 >
