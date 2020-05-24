@@ -24,7 +24,7 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 
    2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
 
-   2.3. [MER de Chen Vs. Pata de gallina](#MER-de-Chen-Vs.-Pata-de-gallina).
+   2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs.-Pata-de-Gallina).
 
 3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
 
