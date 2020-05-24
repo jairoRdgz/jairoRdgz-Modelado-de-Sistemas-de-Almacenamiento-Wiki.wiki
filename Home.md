@@ -24,7 +24,7 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 
    2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
 
-   2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs.-Pata-de-Gallina).
+   2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs-Pata-de-Gallina).
 
 3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
 
@@ -80,7 +80,7 @@ También una de las notaciones más usadas es la conocida como “Pata de gallin
 
 Las entidades se representan como un rectángulo con los bordes redondeados y dentro de los cuales también se presentan los atributos como una lista bajo el nombre de la entidad, antes de cada atributo puede haber símbolos como por ejemplo “*” el cual significa que el atributo es obligatorio o “°” si es opcional y “#” significa que es el atributo identificador de la entidad. Por otro lado las relaciones son líneas que unen a las entidades y también varían según su connotación, si es una línea ininterrumpida es obligatoria, si es punteada es opcional y al final si termina en 3 pequeñas líneas que se dividen (asemejándose a la pata de una gallina) significa que la relación hacia esa entidad es de “Muchos”.
 
-### MER de Chen Vs. Pata de Gallina
+### MER de Chen Vs Pata de Gallina
 
 **Diferencias**
 
