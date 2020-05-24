@@ -9,30 +9,30 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 ![Proceso Modelado](http://materials.cv.uoc.edu/daisy/Materials/PID_00213707/html5/img/05585_m1_01.gif)
 
 
-## Indice
-1. [Elementos del modelado](#Elementos-del-modelado)
+>## Indice
+>1. [Elementos del modelado](#Elementos-del-modelado)
 
-   1.1. [Entidades](#Entidades).
+>>   1.1. [Entidades](#Entidades).
 
-   1.2. [Atributos](#Atributos).
+>>   1.2. [Atributos](#Atributos).
 
-   1.3. [Relaciones](#Relaciones).
+>>   1.3. [Relaciones](#Relaciones).
 
-2. [Modelo conceptual](#Modelo-conceptual).
+>2. [Modelo conceptual](#Modelo-conceptual).
 
-   2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
+>>   2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
 
-   2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
+>>   2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
 
-   2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs-Pata-de-Gallina).
+>>   2.3. [MER de Chen Vs. Pata de Gallina](#MER-de-Chen-Vs-Pata-de-Gallina).
 
-3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
+>3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
 
-4. [SQL](#SQL).
+>4. [SQL](#SQL).
 
-5. [Recomendaciones y buenas prácticas](#Recomendaciones-y-buenas-prácticas).
+>5. [Recomendaciones y buenas prácticas](#Recomendaciones-y-buenas-prácticas).
 
-
+---
 ***
 
 
@@ -99,6 +99,6 @@ De una forma general, la principal y más importante similitud entre estas dos n
 
 ## Modelo relacional y bases de datos
 
-El modelo relacional para las bases de datos es un modelo basado en la lógica de predicados y las teorías de conjuntos, postulado para su uso por primera vez en 1970 por su creador Edgar Frank Codd se convirtió en un paso primordial a la hora de modelar el mundo de un problema.
+El modelo relacional para las bases de datos es un modelo basado en la lógica de predicados y las teorías de conjuntos, postulado para su uso por primera vez en 1970 por su creador *Edgar Frank Codd* se convirtió en un paso primordial a la hora de modelar el mundo de un problema.
 
 En el modelo relacional se toman los datos como conjuntos que se organizan en una tabla por tuplas, en donde cada fila seria un registro de la entidad o relación que representa la tabla y es vista como una N-tupla (N dependiendo del número de datos) donde se ven los diferentes datos que conforman a la entidad o relación, y las columnas serían los campos los datos que conforman las tuplas, teniendo cada columna un único tipo de datos. De esta forma se pueden organizar los registros de una forma que facilita visualizar cada conjunto de datos.
