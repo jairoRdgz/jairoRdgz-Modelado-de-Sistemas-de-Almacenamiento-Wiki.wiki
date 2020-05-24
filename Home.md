@@ -53,7 +53,8 @@ También las relaciones pueden ser de dos tipos. Cuando una relación puede no e
 
 Y por último las relaciones tienen la característica de tener una cardinalidad, lo que nos indica su asociación con las entidades que relaciona, estas pueden tener diferentes valores, **uno** y/o **muchos**. Como las relaciones están asociadas a dos conjuntos de entidades se pueden dar las combinaciones en las que una relación sea de: **uno a uno** -- **muchos a muchos** -- **uno a muchos**.
 
-###Ejemplo
+### Ejemplo
+
 La empresa vojabes Inc. requiere almacenar la información de las ventas de sus diferentes locales.
 los directivos de la empresa le informan que necesitan saber qué productos están siendo vendidos en cada local y que empleado los esta vendiendo para poder realizar la respectiva remuneración.. De cada local se almacenará su código de identificación y su dirección, además de esto cada local cuenta con un administrador y con los empleados a su cargo, de los empleado se sabe su código en la empresa, su nombre, qué productos ha vendido, cuántos productos ha vendido y el precio total de cada venta.
 cada local vende diferentes productos por lo que es necesario almacenar los nombres y precios de cada uno de estos.
