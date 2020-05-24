@@ -13,14 +13,10 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 | Indice |
 |-----------|
 |1. [Elementos del modelado](#Elementos-del-modelado)
-
-|  1.1. [Entidades](#Entidades).
-
-|  1.2. [Atributos](#Atributos).
-
-|  1.3. [Relaciones](#Relaciones).
-
-|2. [Modelo conceptual](#Modelo-conceptual).|
+  1.1. [Entidades](#Entidades).
+  1.2. [Atributos](#Atributos).
+  1.3. [Relaciones](#Relaciones).
+2. [Modelo conceptual](#Modelo-conceptual).|
 
   2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
 
