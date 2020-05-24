@@ -91,7 +91,7 @@ De una forma general, la principal y más importante similitud entre estas dos n
 
 ![ejemplo pata gallina](https://github.com/jairoRdgz/jairoRdgz-Modelado-de-Sistemas-de-Almacenamiento-Wiki/blob/master/Relational_1.png)
 
-![ejemplo pata gallina](https://github.com/jairoRdgz/jairoRdgz-Modelado-de-Sistemas-de-Almacenamiento-Wiki/blob/master/Relational_1.png)
+![ejemplo mer](https://github.com/jairoRdgz/jairoRdgz-Modelado-de-Sistemas-de-Almacenamiento-Wiki/blob/master/Ejemplo%20Modelado.png)
 
 ## Modelo relacional y bases de datos
 
