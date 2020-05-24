@@ -74,6 +74,6 @@ Consta de las entidades (representadas en figura de rectángulos y doble rectán
 ![Partes modelo ER](https://userscontent2.emaze.com/images/860afd83-481c-4605-9da2-ae23ab5d10f8/ce9095cf7603971b6631bc2054311f89.png)
 
 Para nuestro caso de empresa el modelo ER de Chen se vería como el siguiente ejemplo:
-![Ejemplo modelo ER](C:\Users\rdgz\Desktop\Universidad\Modelado de Sistemas\Final Final Modelado\Ejemplo Modelado.png
-)
+
+
 
