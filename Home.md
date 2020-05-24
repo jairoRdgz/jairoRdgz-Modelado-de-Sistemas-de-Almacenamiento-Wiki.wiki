@@ -72,6 +72,8 @@ También una de las notaciones más usadas es la conocida como “Pata de gallin
 
 Las entidades se representan como un rectángulo con los bordes redondeados y dentro de los cuales también se presentan los atributos como una lista bajo el nombre de la entidad, antes de cada atributo puede haber símbolos como por ejemplo “*” el cual significa que el atributo es obligatorio o “°” si es opcional y “#” significa que es el atributo identificador de la entidad. Por otro lado las relaciones son líneas que unen a las entidades y también varían según su connotación, si es una línea ininterrumpida es obligatoria, si es punteada es opcional y al final si termina en 3 pequeñas líneas que se dividen (asemejándose a la pata de una gallina) significa que la relación hacia esa entidad es de “Muchos”.
 
+![ejemplo pata gallina](https://github.com/jairoRdgz/jairoRdgz-Modelado-de-Sistemas-de-Almacenamiento-Wiki/blob/master/Relational_1.png)
+
 ### MER de Chen Vs Pata de Gallina
 
 **Diferencias**
@@ -87,7 +89,9 @@ En ambas notaciones podemos ver que predominan las entidades como el esqueleto p
 
 De una forma general, la principal y más importante similitud entre estas dos notaciones es que ambas tienen el mismo objetivo, el modelado de una base de datos de forma detallada, su representación gráfica que nos ayude a un mejor entendimiento del problema, por lo que no hay una notación mejor o peor, simplemente tenemos mas formas de hacerlo y utilizamos la que mejor se ajuste a nuestro problema.
 
+![ejemplo pata gallina](https://github.com/jairoRdgz/jairoRdgz-Modelado-de-Sistemas-de-Almacenamiento-Wiki/blob/master/Relational_1.png)
 
+![ejemplo pata gallina](https://github.com/jairoRdgz/jairoRdgz-Modelado-de-Sistemas-de-Almacenamiento-Wiki/blob/master/Relational_1.png)
 
 ## Modelo relacional y bases de datos
 
