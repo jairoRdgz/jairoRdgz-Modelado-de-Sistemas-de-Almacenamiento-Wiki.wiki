@@ -20,11 +20,11 @@ Consiste en recolectar la información de los requerimientos y analizar la infor
 
 2. [Modelo conceptual](#Modelo-conceptual).
 
-   2.1. [Notación ER de Chen](#Notación-ER-de-Chen).
+   2.1. [Notación MER de Chen](#Notación-MER-de-Chen).
 
    2.2. [Notación Pata de gallina](#Notación-Pata-de-gallina).
 
-   2.3. [ER de Chen Vs. Pata de gallina](#ER-de-Chen-Vs.-Pata-de-gallina).
+   2.3. [MER de Chen Vs. Pata de gallina](#MER-de-Chen-Vs.-Pata-de-gallina).
 
 3. [Modelo relacional y bases de datos](#Modelo-relacional-y-bases-de-datos).
 
@@ -65,15 +65,30 @@ cada local vende diferentes productos por lo que es necesario almacenar los nomb
 
 En pocas palabras el modelo conceptual es una representación gráfica del problema en donde se muestran las partes de la base de datos. Es importante para identificar de mejor manera cómo se relacionan los distintos aspectos que conforman el mundo que modelamos.
 
-### Notación ER de Chen
+### Notación MER de Chen
 
 El modelo entidad-relación es una forma simple de representar las entidades de una base de datos definida por Peter Chen en 1976.
 
-Consta de las entidades (representadas en figura de rectángulos y doble rectángulo si es débil), las relaciones entre ellas (representadas por rombos) las cuales en las líneas que las unen con sus respectivas entidades tienen la cardinalidad siendo “muchos” representado con una “N” y los atributos de dichas entidades (representados como rectángulos ovalados); un aspecto importante es que las claves primarias se representan como un atributo subrayado.
+Consta de las entidades representadas en figura de rectángulos y en el caso de ser débil un doble rectángulo, las relaciones entre ellas representadas por rombos las cuales en las líneas que las unen con sus respectivas entidades tienen la cardinalidad siendo “uno” representado con un “1” y “muchos” representado con una “N” y los atributos de dichas entidades representados como rectángulos ovalados teniendo en cuenta que las claves primarias se representan como un atributo subrayado.
+
 
 ![Partes modelo ER](https://userscontent2.emaze.com/images/860afd83-481c-4605-9da2-ae23ab5d10f8/ce9095cf7603971b6631bc2054311f89.png)
 
-Para nuestro caso de empresa el modelo ER de Chen se vería como el siguiente ejemplo:
+### Notación Pata de Gallina
 
-![ejemplo mer](https://drive.google.com/file/d/1WVrLugS4TQrG3EuDKwXWVTpdQehLQlwo/view?usp=sharing)
+También una de las notaciones más usadas es la conocida como “Pata de gallina” descripción que cobrará sentido más adelante.
 
+Las entidades se representan como un rectángulo con los bordes redondeados y dentro de los cuales también se presentan los atributos como una lista bajo el nombre de la entidad, antes de cada atributo puede haber símbolos como por ejemplo “*” el cual significa que el atributo es obligatorio o “°” si es opcional y “#” significa que es el atributo identificador de la entidad. Por otro lado las relaciones son líneas que unen a las entidades y también varían según su connotación, si es una línea ininterrumpida es obligatoria, si es punteada es opcional y al final si termina en 3 pequeñas líneas que se dividen (asemejándose a la pata de una gallina) significa que la relación hacia esa entidad es de “Muchos”.
+
+### MER de Chen Vs. Pata de Gallina
+
+**Diferencias**
+La principal y notable diferencia entre ambas notaciones se da en cómo se representan las relaciones, siendo en la pata de gallina omitido por completo el rombo dejando la relación solo en una línea, además de que la cardinalidad no se muestra sobre la línea sino que se da a entender por la forma de la misma. Esto puede llegar a causar problemas si necesitamos una cardinalidad específica pues la pata de gallina solo puede representar o uno o muchos.
+
+Podemos notar otras diferencias como la representación de los atributos de una entidad, en la notación Chen se encuentran enlazadas a la entidad y en pata de gallina se encuentran dentro de la entidad. Sin embargo no crean una notable diferencia a la hora de ser implementadas con tal de entender el problema, a diferencia de las diferencias de las relaciones.
+
+
+**Similitudes**
+En ambas notaciones podemos ver que predominan las entidades como el esqueleto principal del modelo y en base a ellas se acomodan las demás partes, esto debido a que las entidades son los objetos más importantes de nuestro problema pues es de quienes necesitamos gestionar datos.
+
+De una forma general, la principal y más importante similitud entre estas dos notaciones es que ambas tienen el mismo objetivo, el modelado de una base de datos de forma detallada, su representación gráfica que nos ayude a un mejor entendimiento del problema, por lo que no hay una notación mejor o peor, simplemente tenemos mas formas de hacerlo y utilizamos la que mejor se ajuste a nuestro problema.
