@@ -83,12 +83,14 @@ Las entidades se representan como un rectángulo con los bordes redondeados y de
 ### MER de Chen Vs. Pata de Gallina
 
 **Diferencias**
+
 La principal y notable diferencia entre ambas notaciones se da en cómo se representan las relaciones, siendo en la pata de gallina omitido por completo el rombo dejando la relación solo en una línea, además de que la cardinalidad no se muestra sobre la línea sino que se da a entender por la forma de la misma. Esto puede llegar a causar problemas si necesitamos una cardinalidad específica pues la pata de gallina solo puede representar o uno o muchos.
 
 Podemos notar otras diferencias como la representación de los atributos de una entidad, en la notación Chen se encuentran enlazadas a la entidad y en pata de gallina se encuentran dentro de la entidad. Sin embargo no crean una notable diferencia a la hora de ser implementadas con tal de entender el problema, a diferencia de las diferencias de las relaciones.
 
 
 **Similitudes**
+
 En ambas notaciones podemos ver que predominan las entidades como el esqueleto principal del modelo y en base a ellas se acomodan las demás partes, esto debido a que las entidades son los objetos más importantes de nuestro problema pues es de quienes necesitamos gestionar datos.
 
 De una forma general, la principal y más importante similitud entre estas dos notaciones es que ambas tienen el mismo objetivo, el modelado de una base de datos de forma detallada, su representación gráfica que nos ayude a un mejor entendimiento del problema, por lo que no hay una notación mejor o peor, simplemente tenemos mas formas de hacerlo y utilizamos la que mejor se ajuste a nuestro problema.
