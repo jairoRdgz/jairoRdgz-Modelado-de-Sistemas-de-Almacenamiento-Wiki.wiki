@@ -64,7 +64,7 @@ Consta de las entidades representadas en figura de rectángulos y en el caso de 
 
 ![Partes modelo ER](https://userscontent2.emaze.com/images/860afd83-481c-4605-9da2-ae23ab5d10f8/ce9095cf7603971b6631bc2054311f89.png)
 
-![ejemplo mer](blob:https://img42.com/b08b1a47-a48e-4c64-b60f-0c614858d1ab)
+![ejemplo mer](https://img42.com/b08b1a47-a48e-4c64-b60f-0c614858d1ab)
 
 ### Notación Pata de Gallina
 
