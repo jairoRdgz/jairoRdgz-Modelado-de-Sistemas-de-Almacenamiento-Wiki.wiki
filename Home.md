@@ -98,3 +98,6 @@ De una forma general, la principal y más importante similitud entre estas dos n
 El modelo relacional para las bases de datos es un modelo basado en la lógica de predicados y las teorías de conjuntos, postulado para su uso por primera vez en 1970 por su creador *Edgar Frank Codd* se convirtió en un paso primordial a la hora de modelar el mundo de un problema.
 
 En el modelo relacional se toman los datos como conjuntos que se organizan en una tabla por tuplas, en donde cada fila seria un registro de la entidad o relación que representa la tabla y es vista como una N-tupla (N dependiendo del número de datos) donde se ven los diferentes datos que conforman a la entidad o relación, y las columnas serían los campos los datos que conforman las tuplas, teniendo cada columna un único tipo de datos. De esta forma se pueden organizar los registros de una forma que facilita visualizar cada conjunto de datos.
+
+## SQL 
+
