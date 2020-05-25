@@ -101,3 +101,46 @@ En el modelo relacional se toman los datos como conjuntos que se organizan en un
 
 ## SQL 
 
+SQL (por sus siglas en inglés Structured Query Language; en español lenguaje de consulta estructurada) es un lenguaje de dominio específico utilizado en programación, diseñado para administrar, y recuperar información de sistemas de gestión de bases de datos relacionales.
+
+Ahora vamos a transformar en tablas para nuestra base de datos los distintos elementos de los modelos conceptuales, usando el lenguaje de dominio SQL mediante diferentes comando para la creación de tablas.
+
+Todas las entidades se transforman en tablas, algunas de las relaciones también lo hacen, y todos los atributos de estas tablas se convierten en columnas de las mismas.
+
+Para crear, llenar, modificar y buscar tablas usando el lenguaje SQL vamos a usar los siguientes comandos basados en el ejemplo planteado al comienzo:
+
+### CREATE TABLE: 
+
+Este comando se encarga de crear una nueva tabla, se deben especificar las columnas o atributos de esta tabla al crearse junto con los tamaños o caracteristicas del tipo de informacion que sera almacenada en estas columnas.
+ 
+CREATE TABLE nombre_de_tabla(atributo1 tipoAtributo(tamaño), atributo2 tipoAtributo(tamaño),...);
+
+CREATE TABLE local (
+idlocal CHAR(4),
+direccion VARCHAR(30),
+PRIMARY KEY(idLocal)
+);
+
+### INESERT:
+
+Este comando se encarga del llenado de las tablas ya creadas, las tablas se llenan una fila a la vez y se llenan unicamente con los valores especificados en la creacion de la tabla o tambien se llenaran unicamente las columnas especificadas en el mismo comando INSERT
+
+INSERT INTO nombre_de_tabla(atributo1, atributo2,...) VALUES ("valor 1", "valor 2",...);
+
+INSERT INTO local (idLocal, direccion) VALUES ('A001',"Cra 123 #345");
+
+### SELECT: 
+
+Este comando se encarga de la busqueda y filtrado de la informacion de las tablas este comando tiene dos variantes el SELECT * que hace una busqueda de todas las filas que cumplan con la condicion de busqueda y el SELECT atributo1, atributo2,... que unicamente buscara y mostrara las columnas especificadas en esta.
+
+SELECT * FROM nombre_de_tabla WHERE (condicion de busqueda);  
+
+SELECT * FROM local WHERE idlocal = 'A001'; 
+
+## Recomandaciones y buenas practicas
+
+* siempre crea un modelo relacional antes de crear tus tablas en sql pues de esta forma es mas facil encontrar errores en el diseño
+* si la condicion de busqueda al usar el comando SELECT se deja en blanco o se coloca un 1 el resultado de la busqueda seran todas las filas
+* siempre ten en cuenta que tipo de informacion y cuanta vas a almacenar en el momento de escoger que tipo de variable va a recibir dicha informacion esto con el objetivo de que toda la informacion sea almacenada correctamente y que la base de datos no resulte mas pesada de lo necesario
+
+
